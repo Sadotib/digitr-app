@@ -1,8 +1,7 @@
-BURD
+DigitR
 =======
-an Android application that identifies bird 
-species from images using deep learning techniques. By training a convolutional 
-neural network(CNN) on a dataset of bird images, we developed a lightweight and 
-efficient model suitable for mobile integration. Using TensorFlow, MobileNetV2, 
-and other ML tools, we trained and evaluated the model before converting and 
-deploying it in a mobile-friendly format. 
+An Android application that recognizes handwritten digits using a custom CNN.
+
+The custom CNN is developed through iterations starting from a Multilayer Perceptron with 1 hidden layer and a input and output layer. The model is build without using third party libraries like Tensorflow to predict the output. 
+
+THIS PROJECT WAS DEVELOPED PURELY FOR LEARNING PURPOSES.
