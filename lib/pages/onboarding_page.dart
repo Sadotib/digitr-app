@@ -1,5 +1,5 @@
-import 'package:turd/utils/controllers/onboarding_controller.dart';
-import 'package:turd/utils/helper/helper.dart';
+import 'package:digitr/utils/controllers/onboarding_controller.dart';
+import 'package:digitr/utils/helper/helper.dart';
 import 'package:flutter/material.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 import 'package:get/get.dart';

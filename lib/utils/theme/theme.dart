@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:turd/utils/theme/button_theme.dart';
-import 'package:turd/utils/theme/bottomsheet_theme.dart';
-import 'package:turd/utils/theme/text_theme.dart';
-import 'package:turd/utils/theme/appbar_theme.dart';
-import 'package:turd/utils/theme/bottombar_theme.dart';
-import 'package:turd/utils/theme/card_theme.dart';
-import 'package:turd/utils/theme/iconbutton_theme.dart';
-import 'package:turd/utils/theme/outlinebutton_theme.dart';
+import 'package:digitr/utils/theme/button_theme.dart';
+import 'package:digitr/utils/theme/bottomsheet_theme.dart';
+import 'package:digitr/utils/theme/text_theme.dart';
+import 'package:digitr/utils/theme/appbar_theme.dart';
+import 'package:digitr/utils/theme/bottombar_theme.dart';
+import 'package:digitr/utils/theme/card_theme.dart';
+import 'package:digitr/utils/theme/iconbutton_theme.dart';
+import 'package:digitr/utils/theme/outlinebutton_theme.dart';
 
 class AppTheme {
   AppTheme._();

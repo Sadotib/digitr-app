@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:turd/utils/helper/helper.dart';
+import 'package:digitr/utils/helper/helper.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});

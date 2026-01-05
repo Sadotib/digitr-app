@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:turd/pages/main_screen.dart';
-import 'package:turd/pages/onboarding_page.dart';
-import 'package:turd/utils/theme/theme.dart';
+import 'package:digitr/pages/main_screen.dart';
+import 'package:digitr/pages/onboarding_page.dart';
+import 'package:digitr/utils/theme/theme.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});

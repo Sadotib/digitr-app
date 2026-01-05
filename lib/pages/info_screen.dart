@@ -1,5 +1,5 @@
-import 'package:turd/utils/theme/theme.dart';
-import 'package:turd/utils/helper/helper.dart';
+import 'package:digitr/utils/theme/theme.dart';
+import 'package:digitr/utils/helper/helper.dart';
 import 'package:flutter/material.dart';
 
 

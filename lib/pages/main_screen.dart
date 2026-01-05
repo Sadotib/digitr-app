@@ -4,9 +4,9 @@ import 'home_page.dart';
 import 'settings_screen.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 // import 'package:flutter_tflite/flutter_tflite.dart';
-import 'package:turd/pages/more_screen.dart';
+import 'package:digitr/pages/more_screen.dart';
 import 'package:flutter/services.dart';
-import 'package:turd/utils/helper/label_image_helper.dart';
+import 'package:digitr/utils/helper/label_image_helper.dart';
 
 
 class MainScreen extends StatefulWidget {

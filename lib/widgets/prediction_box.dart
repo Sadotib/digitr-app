@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:turd/pages/home_page.dart';
+import 'package:digitr/pages/home_page.dart';
 
 // class PredictionBox extends StatelessWidget {
 

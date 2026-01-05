@@ -9,26 +9,25 @@ Future<File?> cropImage(XFile pickedFile) async {
 
     uiSettings: [
       AndroidUiSettings(
+        showCropGrid: false,
+        hideBottomControls: true,
+        statusBarLight: false,
+        cropStyle: CropStyle.rectangle,
         toolbarTitle: 'Crop Image',
-        toolbarColor: Color(0xFF1F4BEA),
+        toolbarColor: Colors.black,
         toolbarWidgetColor: Colors.white,
-        initAspectRatio: CropAspectRatioPreset.original,
-        lockAspectRatio: false,
-        aspectRatioPresets: [
-          CropAspectRatioPreset.original,
-          CropAspectRatioPreset.square,
-          CropAspectRatioPreset.ratio4x3,
-          CropAspectRatioPreset.ratio16x9,
-        ],
+        initAspectRatio: CropAspectRatioPreset.square,
+        lockAspectRatio: true,
+        aspectRatioPresets: [CropAspectRatioPreset.square],
       ),
       IOSUiSettings(
         title: 'Crop Image',
-        aspectRatioPresets: [
-          CropAspectRatioPreset.original,
-          CropAspectRatioPreset.square,
-          CropAspectRatioPreset.ratio4x3,
-          CropAspectRatioPreset.ratio16x9,
-        ],),
+        aspectRatioLockEnabled: true,
+        cropStyle: CropStyle.rectangle,
+        doneButtonTitle: "Save",
+        cancelButtonTitle: "Cancel",
+        aspectRatioPresets: [CropAspectRatioPreset.square],
+      ),
     ],
   );
 

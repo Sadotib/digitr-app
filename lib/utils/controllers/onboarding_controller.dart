@@ -1,7 +1,7 @@
-import 'package:turd/pages/home_page.dart';
+import 'package:digitr/pages/home_page.dart';
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
-import 'package:turd/pages/main_screen.dart';
+import 'package:digitr/pages/main_screen.dart';
 
 class OnboardingController extends GetxController{
   static OnboardingController get instance => Get.find();

@@ -1,4 +1,4 @@
-name: turd
+name: digitr
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -36,7 +36,6 @@ dependencies:
   cupertino_icons: "1.0.8"
   get_it: "8.0.3"
   flutter_native_splash: 2.2.16
-  image_picker: 0.8.5+3 
   lottie: 3.3.0
   simple_gradient_text: 1.3.0
   smooth_page_indicator: 1.2.1
@@ -46,7 +45,8 @@ dependencies:
   image: ^3.3.0
   tflite_flutter: ^0.11.0
   http: ^1.4.0
-  image_cropper: ^9.0.0
+  image_cropper: "9.1.0"
+  image_picker: "1.1.2"
   
 
 
@@ -135,7 +135,7 @@ flutter_native_splash:
 
   # The image parameter allows you to specify an image used in the splash screen.  It must be a
   # png file and should be sized for 4x pixel density.
-  image: assets/icons/Frame 1 (1).png
+  image: assets/icons/d.png
 
   # The branding property allows you to specify an image used as branding in the splash screen.
   # It must be a png file. It is supported for Android, iOS and the Web.  For Android 12,
@@ -157,7 +157,7 @@ flutter_native_splash:
   # color_dark and background_image_dark cannot both be set.
   color_dark: "#000000"
   #background_image_dark: "assets/dark-background.png"
-  image_dark: assets/icons/Frame 1 (1).png
+  image_dark: assets/icons/d.png
   branding_dark: assets/icons/Frame 1.png
 
   # From Android 12 onwards, the splash screen is handled differently than in previous versions.
@@ -173,7 +173,7 @@ flutter_native_splash:
     # 768 pixels in diameter.  To fit a 1152x1152 image within a circle with a 768 diameter, simply 
     # ensure that the most important design elements of your image are placed within a circular area
     # with a 768 diameter at the center of the 1152x1152 canvas.
-    image: assets/icons/Frame 1 (1).png
+    image: assets/icons/d.png
 
     # Splash screen background color.
     color: "#FFFFFF"
@@ -188,7 +188,7 @@ flutter_native_splash:
     # The image_dark, color_dark, icon_background_color_dark, and branding_dark set values that
     # apply when the device is in dark mode. If they are not specified, the app will use the
     # parameters from above.  If there is no parameter above, the app will use the light mode values.
-    image_dark: assets/icons/Frame 1 (1).png
+    image_dark: assets/icons/d.png
     color_dark: "#000000"
     #icon_background_color_dark: "#eeeeee"
 

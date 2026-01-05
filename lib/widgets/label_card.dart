@@ -1,6 +1,6 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:turd/utils/helper/helper.dart';
+import 'package:digitr/utils/helper/helper.dart';
 
 
 class LabelCard extends StatefulWidget {

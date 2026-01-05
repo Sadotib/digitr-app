@@ -6,8 +6,7 @@ class BirdResult {
 
   BirdResult._internal();
 
-  late String prediction;
-  late double confidence ;
+  late int prediction;
 }
 
 

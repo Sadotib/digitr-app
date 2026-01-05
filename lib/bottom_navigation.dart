@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/state_manager.dart';
-import 'package:turd/pages/home_page.dart';
+import 'package:digitr/pages/home_page.dart';
 import 'package:get/get.dart';
 
 class NavigationMenu extends StatelessWidget {
